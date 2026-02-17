@@ -1,50 +1,476 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Universe Digital Store</title>
+    <title>Universe Digital Store - Toko Online Premium</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="database/logo.jpg" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
 </head>
 <body>
-    <!-- Animasi web -->
-    <div class="animation-container">
-        <div class="animation"></div>
+    <!-- Preloader dengan animasi lebih smooth -->
+    <div class="preloader">
+        <div class="loader-content">
+            <div class="universe-logo">
+                <div class="logo-circle">
+                    <span>U</span>
+                </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+            <h2 class="loader-title">Universe Digital Store</h2>
+            <p class="loader-text">Loading cosmic experience...</p>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
     </div>
-    <div class="container">
-        <header>
-            <h1>Universe Digital Store</h1>
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#contact">Contact</a></li>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/6288295039238" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#beranda" class="logo">
+                    <span class="logo-icon">🌌</span>
+                    <span class="logo-text">Universe<span>Digital</span></span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#beranda" class="nav-link active"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="#produk" class="nav-link"><i class="fas fa-shopping-bag"></i> Produk</a></li>
+                    <li><a href="#kontak" class="nav-link"><i class="fas fa-address-book"></i> Kontak</a></li>
                 </ul>
-            </nav>
-        </header>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-        <section id="home">
-            <h2>Welcome to Universe Digital Store</h2>
-            <p>Your one-stop shop for all your digital needs. Explore our wide range of products and services.</p>
+    <!-- Main Content -->
+    <main>
+        <!-- Beranda Section -->
+        <section id="beranda" class="section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Selamat Datang di <span>Universe Digital Store</span></h1>
+                    <p class="hero-subtitle">Toko Online Terpercaya untuk Kebutuhan Digital Anda</p>
+                    <a href="#produk" class="cta-button">Lihat Produk <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-card">
+                        <div class="card-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Produk Premium</h3>
+                        <p>Kualitas terbaik dengan harga terjangkau</p>
+                    </div>
+                    <div class="floating-card">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Aman & Terpercaya</h3>
+                        <p>Transaksi aman dengan garansi</p>
+                    </div>
+                    <div class="floating-card">
+                        <div class="card-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Support 24/7</h3>
+                        <p>Customer Service siap membantu</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <div class="info-card">
+                    <h2><i class="fas fa-info-circle"></i> Informasi Toko</h2>
+                    <p>Universe Digital Store adalah toko online terpercaya yang menyediakan berbagai kebutuhan digital seperti aplikasi premium, sewa bot WhatsApp, top up game, dan pulsa/kuota. Kami berkomitmen untuk memberikan layanan terbaik dengan proses cepat dan aman.</p>
+                    
+                    <div class="feature-list">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Produk Original & Berkualitas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Transaksi Cepat & Aman</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Garansi Pengembalian Dana</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Customer Support 24/7</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h2><i class="fas fa-shopping-cart"></i> Tata Cara Pemesanan</h2>
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>Pilih Produk</h3>
+                                <p>Pilih produk yang ingin Anda beli dari katalog kami</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>Isi Data Diri</h3>
+                                <p>Isi formulir pemesanan dengan data yang valid</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>Pilih Metode Bayar</h3>
+                                <p>Pilih metode pembayaran yang tersedia</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>Konfirmasi & Selesai</h3>
+                                <p>Konfirmasi pembayaran dan terima produk Anda</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="products">
-            <h2>Our Products</h2>
-            <!-- Product listings will go here -->
+        <!-- Produk Section -->
+        <section id="produk" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-shopping-bag"></i> Katalog Produk</h2>
+                <p>Temukan berbagai produk digital berkualitas untuk kebutuhan Anda</p>
+            </div>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Cari produk...">
+                    <button id="clearSearch" class="clear-search"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="search-info">
+                    <span id="searchResultCount">0</span> produk ditemukan
+                </div>
+            </div>
+            
+            <!-- Categories Filter -->
+            <div class="category-filter" id="categoryFilter">
+                <button class="category-btn active" data-category="all">Semua Produk</button>
+                <!-- Categories will be generated dynamically -->
+            </div>
+            
+            <!-- Products Container -->
+            <div class="products-container" id="productsContainer">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState">
+                <i class="fas fa-box-open"></i>
+                <h3>Tidak ada produk ditemukan</h3>
+                <p>Coba cari dengan kata kunci lain atau pilih kategori yang berbeda</p>
+            </div>
         </section>
 
-        <section id="about">
-            <h2>About Us</h2>
-            <p>Universe Digital Store is dedicated to providing the best digital products and services to our customers. We strive for excellence and customer satisfaction.</p>
+        <!-- Kontak Section -->
+        <section id="kontak" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-address-book"></i> Hubungi Kami</h2>
+                <p>Terhubung dengan kami melalui berbagai platform berikut</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3><i class="fas fa-headset"></i> Customer Service</h3>
+                        <p>Kami siap membantu Anda 24/7</p>
+                        
+                        <div class="contact-details">
+                            <a href="https://wa.me/6288295039238" class="contact-btn" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <div>
+                                    <span class="contact-label">WhatsApp CS</span>
+                                    <span class="contact-value">+62 882-9503-9238</span>
+                                </div>
+                            </a>
+                            
+                            <a href="mailto:zarrsenpai88@gmail.com" class="contact-btn" target="_blank">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-value">zarrsenpai88@gmail.com</span>
+                                </div>
+                            </a>
+                            
+                            <a href="https://t.me/zarrstoreid" class="contact-btn" target="_blank">
+                                <i class="fab fa-telegram"></i>
+                                <div>
+                                    <span class="contact-label">Telegram</span>
+                                    <span class="contact-value">t.me/zarrstoreid</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3><i class="fas fa-share-alt"></i> Sosial Media</h3>
+                        <p>Ikuti kami di sosial media</p>
+                        
+                        <div class="social-links">
+                            <a href="https://instagram.com/mee.zarr" class="social-btn" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                                <span>@mee.zarr</span>
+                            </a>
+                            
+                            <a href="https://tiktok.com/@iki.sizarr" class="social-btn" target="_blank">
+                                <i class="fab fa-tiktok"></i>
+                                <span>@iki.sizarr</span>
+                            </a>
+                            
+                            <a href="https://github.com/meezarr715-ux" class="social-btn" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span>meezarr715-ux</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3><i class="fas fa-star"></i> Testimoni</h3>
+                        <p>Lihat testimoni dari pelanggan kami</p>
+                        
+                        <div class="testimonial-links">
+                            <a href="https://t.me/testizarrid" class="testimonial-btn" target="_blank">
+                                <i class="fab fa-telegram"></i>
+                                <div>
+                                    <span class="testimonial-label">Testimoni Telegram</span>
+                                    <span class="testimonial-value">t.me/testizarrid</span>
+                                </div>
+                            </a>
+                            
+                            <a href="https://whatsapp.com/channel/0029Vb7SGtk8kyyDJCe3lP3h" class="testimonial-btn" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <div>
+                                    <span class="testimonial-label">Testimoni WhatsApp</span>
+                                    <span class="testimonial-value">whatsapp.com/channel/...</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collaborators-section">
+                    <div class="collaborators-card">
+                        <h3><i class="fas fa-users"></i> Universe Digital Team</h3>
+                        <p>Tim profesional yang siap melayani Anda</p>
+                        
+                        <div class="team-info">
+                            <i class="fas fa-rocket"></i>
+                            <span class="team-name">Universe Digital Team</span>
+                        </div>
+                        
+                        <div class="collaborators-grid">
+                            <div class="collaborator">ᴀǫɪʟᴅᴇᴠ</div>
+                            <div class="collaborator">sᴀʙᴀᴍᴀʀᴛ</div>
+                            <div class="collaborator">ᴠɪᴏɴ sʜɪᴢᴀᴡᴀ</div>
+                            <div class="collaborator">ᴡᴀɴᴢ ᴘʀᴇsᴇᴛ</div>
+                            <div class="collaborator">ᴋᴇɪᴛʜᴀ</div>
+                            <div class="collaborator">ᴢᴇᴇᴅᴀɴ ʟᴇᴇ ɴᴀᴛᴀɴᴀᴇʟ</div>
+                            <div class="collaborator">ᴀʟʏᴀ sᴛᴏʀᴇ</div>
+                            <div class="collaborator">ᴢᴀᴀʀ</div>
+                            <div class="collaborator">xʏʀᴀɴ</div>
+                            <div class="collaborator">ᴍᴀʜɪʀᴏ ᴇᴅɪᴛᴢ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
+    </main>
 
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>If you have any questions or need assistance, please feel free to contact us at
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🌌</span>
+                <span class="logo-text">Universe<span>Digital</span></span>
+                <p>Toko Online Digital Terpercaya</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Menu</h4>
+                    <a href="#beranda" class="footer-link">Beranda</a>
+                    <a href="#produk" class="footer-link">Produk</a>
+                    <a href="#kontak" class="footer-link">Kontak</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Bantuan</h4>
+                    <a href="https://wa.me/6288295039238" class="footer-link" target="_blank">Customer Service</a>
+                    <a href="#beranda" class="footer-link">Cara Pemesanan</a>
+                    <a href="#kontak" class="footer-link">Testimoni</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Ikuti Kami</h4>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/mee.zarr" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://tiktok.com/@iki.sizarr" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://github.com/meezarr715-ux" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://t.me/zarrstoreid" target="_blank"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Universe Digital Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeOrderModal">&times;</button>
+            <div class="modal-body">
+                <h2 class="modal-title">Form Pemesanan</h2>
+                <form id="orderForm">
+                    <input type="hidden" id="selectedProductId">
+                    <input type="hidden" id="selectedProductName">
+                    <input type="hidden" id="selectedProductPrice">
+                    
+                    <div class="form-group">
+                        <label for="customerName"><i class="fas fa-user"></i> Nama Lengkap</label>
+                        <input type="text" id="customerName" required placeholder="Masukkan nama lengkap">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customerContact"><i class="fas fa-phone-alt"></i> No HP / ID Game</label>
+                        <input type="text" id="customerContact" required placeholder="Masukkan nomor HP atau ID Game">
+                        <small class="form-help">Isi dengan ID Game jika membeli top up game</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-credit-card"></i> Metode Pembayaran</label>
+                        <div class="payment-options">
+                            <div class="payment-option">
+                                <input type="radio" id="paymentDana" name="payment" value="Dana" required>
+                                <label for="paymentDana" class="payment-label">
+                                    <div class="payment-icon">
+                                        <i class="fas fa-wallet"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <span class="payment-name">Dana</span>
+                                        <span class="payment-detail">a.n. zaenulenka</span>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <div class="payment-option">
+                                <input type="radio" id="paymentOvo" name="payment" value="Ovo" required>
+                                <label for="paymentOvo" class="payment-label">
+                                    <div class="payment-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <span class="payment-name">OVO</span>
+                                        <span class="payment-detail">a.n. Azwar</span>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <div class="payment-option">
+                                <input type="radio" id="paymentGopay" name="payment" value="Gopay" required>
+                                <label for="paymentGopay" class="payment-label">
+                                    <div class="payment-icon">
+                                        <i class="fas fa-qrcode"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <span class="payment-name">GoPay</span>
+                                        <span class="payment-detail">a.n. Enka Azwar</span>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <div class="payment-option">
+                                <input type="radio" id="paymentQris" name="payment" value="Qris" required>
+                                <label for="paymentQris" class="payment-label">
+                                    <div class="payment-icon">
+                                        <i class="fas fa-qrcode"></i>
+                                    </div>
+                                    <div class="payment-info">
+                                        <span class="payment-name">QRIS</span>
+                                        <span class="payment-detail">QR Chat Owner Langsung</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="order-summary">
+                        <h3>Ringkasan Pesanan</h3>
+                        <div class="summary-item">
+                            <span>Produk:</span>
+                            <span id="summaryProductName">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Harga:</span>
+                            <span id="summaryProductPrice">-</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span>Total:</span>
+                            <span id="summaryTotalPrice">-</span>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-order-btn">
+                        <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                    </button>
+                    
+                    <button type="button" class="change-product-btn" id="changeProductBtn">
+                        <i class="fas fa-exchange-alt"></i> Ganti Produk
+                    </button>
+                    
+                    <p class="form-notice">
+                        <i class="fas fa-info-circle"></i> Setelah mengisi form, Anda akan diarahkan ke WhatsApp untuk mengirim detail pesanan.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
